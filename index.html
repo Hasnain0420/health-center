@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-container">
+        <div class="welcome">
+          <p>Welcome to a Professional Health Care</p>
+        </div>
+
+        <div class="header-contact-area">
+          <div class="content">
+            <i class="fa-solid fa-phone" style="color: #a5c422"></i>
+            <p>010-060-0160</p>
+          </div>
+
+          <div class="content">
+            <i class="fa-solid fa-calendar-days" style="color: #a5c422"></i>
+            <p>6:00 AM - 10:00 PM (Mon-Fri)</p>
+          </div>
+
+          <div class="content">
+            <i class="fa-solid fa-envelope" style="color: #a5c422"></i>
+            <a href="#">info@company.com</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <nav>
+        <!-- Mobile Sidebar -->
+        <ul class="sideBar">
+          <li class="close-btn" onclick="hideMenu()">
+            <a href="#">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 -960 960 960"
+                width="24px"
+                fill="black"
+              >
+                <path
+                  d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"
+                />
+              </svg>
+            </a>
+          </li>
+
+          <li>
+            <a href="#home">Home</a>
+          </li>
+
+          <li>
+            <a href="#about">About Us</a>
+          </li>
+
+          <li>
+            <a href="#doctors">Doctors</a>
+          </li>
+
+          <li>
+            <a href="#news">News</a>
+          </li>
+
+          <li>
+            <a href="#">Contact</a>
+          </li>
+
+          <li>
+            <button>Make an appointment</button>
+          </li>
+        </ul>
+
+        <!-- Desktop / Top Navigation -->
+        <ul class="topBar">
+          <li class="logo">
+            <a href="#"
+              ><span
+                style="background-color: #a5c422; color: white; font-size: 24px"
+                >H</span
+              >
+              <p>ealth Center</p></a
+            >
+          </li>
+
+          <li class="hideonmobile">
+            <a href="#home">Home</a>
+          </li>
+
+          <li class="hideonmobile">
+            <a href="#about">About Us</a>
+          </li>
+
+          <li class="hideonmobile">
+            <a href="#doctors">Doctors</a>
+          </li>
+
+          <li class="hideonmobile">
+            <a href="#news">News</a>
+          </li>
+
+          <li class="hideonmobile">
+            <a href="#">Contact</a>
+          </li>
+
+          <li class="hideonmobile btn">
+            <button>Make an appointment</button>
+          </li>
+
+          <li class="menubtn" onclick="showMenu()">
+            <a href="#">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 -960 960 960"
+                width="24px"
+                fill="black"
+              >
+                <path
+                  d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"
+                />
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <section class="Hero-container" id="home">
+        <!-- Radio inputs to control slides without JavaScript -->
+        <input type="radio" name="slider" id="slide1" checked />
+        <input type="radio" name="slider" id="slide2" />
+        <input type="radio" name="slider" id="slide3" />
+
+        <!-- Slides Track -->
+        <div class="slides">
+          <!-- Slide 1 -->
+          <div class="slide slide-1">
+            <div class="overlay"></div>
+            <div class="slide-content">
+              <p class="subtitle">Let's make your life happier</p>
+              <h2 class="title">Healthy Living</h2>
+              <a href="#doctors" class="btn" id="btn1">Meet Our Doctors</a>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="slide slide-2">
+            <div class="overlay"></div>
+            <div class="slide-content">
+              <p class="subtitle">Aenean luctus lobortis tellus</p>
+              <h2 class="title">New Lifestyle</h2>
+              <a href="#about" class="btn" id="btn2">More About Us</a>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="slide slide-3">
+            <div class="overlay"></div>
+            <div class="slide-content">
+              <p class="subtitle">Pellentesque nec libero nisi</p>
+              <h2 class="title">Your Health Benefits</h2>
+              <a href="#" class="btn" id="btn3">Read Stories</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dot Navigation Controls -->
+        <div class="dots">
+          <label for="slide1" class="dot"></label>
+          <label for="slide2" class="dot"></label>
+          <label for="slide3" class="dot"></label>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about-container">
+          <div class="about-content">
+            <h2 class="about-title">
+              Welcome to Your <span class="health-icon">H</span>ealth Center
+            </h2>
+
+            <div class="about-text">
+              <p>
+                Aenean luctus lobortis tellus, vel ornare enim molestie
+                condimentum. Curabitur lacinia nisi vitae velit volutpat
+                venenatis.
+              </p>
+              <p>
+                Sed a dignissim lacus. Quisque fermentum est non orci commodo, a
+                luctus urna mattis. Ut placerat, diam a tempus vehicula.
+              </p>
+            </div>
+
+            <figure class="author">
+              <img
+                src="assets/images/author-image.jpg"
+                alt="Dr. Neil Jackson"
+                class="author-img"
+              />
+              <figcaption class="author-info">
+                <h3>Dr. Neil Jackson</h3>
+                <p>General Principal</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="doctors" id="doctors">
+        <div class="doctors-container">
+          <div class="doctors-heading">
+            <h2>OUR DOCTORS</h2>
+          </div>
+
+          <div class="doctor-content">
+            <div class="doctor-boxes">
+              <div class="doctor-image">
+                <img src="assets/images/team-1.jpg" alt="team 1" />
+              </div>
+              <div class="doctor-card">
+                <div class="doctor-card-content">
+                  <div class="card-header">
+                    <h3 class="name">Nate Baston</h3>
+                    <p class="role">General Principal</p>
+                  </div>
+
+                  <div class="doc-divider"></div>
+
+                  <div class="contact-info">
+                    <div class="contact-item">
+                      <i class="fa-solid fa-phone"></i>
+                      <a href="tel:010-020-0120">010-020-0120</a>
+                    </div>
+                    <div class="contact-item">
+                      <i class="fa-regular fa-envelope"></i>
+                      <a href="mailto:general@company.com"
+                        >general@company.com</a
+                      >
+                    </div>
+                    <ul class="social-icon">
+                      <li>
+                        <a href="#"
+                          ><i
+                            class="fa-solid fa-envelope fa-2xl"
+                            style="color: rgb(128, 128, 128)"
+                          ></i>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#"
+                          ><i
+                            class="fa-brands fa-linkedin fa-2xl"
+                            style="color: rgb(128, 128, 128)"
+                          ></i>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="doctor-boxes">
+              <div class="doctor-image">
+                <img src="assets/images/team-2.jpg" alt="team 2" />
+              </div>
+              <div class="doctor-card">
+                <div class="doctor-card-content">
+                  <div class="card-header">
+                    <h3 class="name">Nate Baston</h3>
+                    <p class="role">General Principal</p>
+                  </div>
+
+                  <div class="doc-divider"></div>
+
+                  <div class="contact-info">
+                    <div class="contact-item">
+                      <i class="fa-solid fa-phone"></i>
+                      <a href="tel:010-020-0120">010-020-0120</a>
+                    </div>
+                    <div class="contact-item">
+                      <i class="fa-regular fa-envelope"></i>
+                      <a href="mailto:general@company.com"
+                        >general@company.com</a
+                      >
+                    </div>
+                    <ul class="social-icon">
+                      <li>
+                        <a href="#"
+                          ><i
+                            class="fa-brands fa-square-facebook fa-2xl"
+                            style="color: rgb(128, 128, 128)"
+                          ></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a href="#"
+                          ><i
+                            class="fa-solid fa-envelope fa-2xl"
+                            style="color: rgb(128, 128, 128)"
+                          ></i>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#"
+                          ><i
+                            class="fa-brands fa-flickr fa-2xl"
+                            style="color: rgb(128, 128, 128)"
+                          ></i>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="doctor-boxes">
+              <div class="doctor-image">
+                <img src="assets/images/team-3.jpg" alt="team 3" />
+              </div>
+              <div class="doctor-card">
+                <div class="doctor-card-content">
+                  <div class="card-header">
+                    <h3 class="name">Nate Baston</h3>
+                    <p class="role">General Principal</p>
+                  </div>
+
+                  <div class="doc-divider"></div>
+
+                  <div class="contact-info">
+                    <div class="contact-item">
+                      <i class="fa-solid fa-phone"></i>
+                      <a href="tel:010-020-0120">010-020-0120</a>
+                    </div>
+                    <div class="contact-item">
+                      <i class="fa-regular fa-envelope"></i>
+                      <a href="mailto:general@company.com"
+                        >general@company.com</a
+                      >
+                    </div>
+                    <ul class="social-icon">
+                      <li>
+                        <a href="#"
+                          ><i
+                            class="fa-brands fa-twitter fa-2xl"
+                            style="color: rgb(128, 128, 128)"
+                          ></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a href="#"
+                          ><i
+                            class="fa-solid fa-envelope fa-2xl"
+                            style="color: rgb(128, 128, 128)"
+                          ></i>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="news" id="news">
+        <div class="news-container">
+          <div class="news-heading">
+            <h2>LATEST NEWS</h2>
+          </div>
+          <div class="news-grid">
+            <div class="news-card">
+              <div class="news-image">
+                <img src="assets/images/news-1.jpg" alt="Doctor using laptop" />
+              </div>
+
+              <div class="news-content">
+                <p class="news-date">March 08, 2018</p>
+
+                <h2>About Amazing Technology</h2>
+
+                <p class="news-description">
+                  Maecenas risus neque, placerat volutpat tempor ut, vehicula et
+                  felis.
+                </p>
+
+                <div class="divider"></div>
+
+                <div class="author">
+                  <img
+                    src="assets/images/author-image.jpg"
+                    alt="Jeremie Carlson"
+                  />
+
+                  <div class="author-info">
+                    <h3>J eremie Carlson</h3>
+                    <p>CEO / Founder</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="news-card">
+              <div class="news-image">
+                <img src="assets/images/news-2.jpg" alt="Doctor using laptop" />
+              </div>
+
+              <div class="news-content">
+                <p class="news-date">February 20, 2018</p>
+
+                <h2>Introducing a new healing process</h2>
+
+                <p class="news-description">
+                  Fusce vel sem finibus, rhoncus massa non, aliquam velit. Nam
+                  et est ligula.
+                </p>
+
+                <div class="divider"></div>
+
+                <div class="author">
+                  <img
+                    src="assets/images/author-image.jpg"
+                    alt="Jeremie Carlson"
+                  />
+
+                  <div class="author-info">
+                    <h3>Jason Stewart</h3>
+                    <p>General Director</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="news-card">
+              <div class="news-image">
+                <img src="assets/images/news-3.jpg" alt="Doctor using laptop" />
+              </div>
+
+              <div class="news-content">
+                <p class="news-date">January 27, 2018</p>
+
+                <h2>Review Annual Medical Research</h2>
+
+                <p class="news-description">
+                  Vivamus non nulla semper diam cursus maximus. Pellentesque
+                  dignissim.
+                </p>
+
+                <div class="divider"></div>
+
+                <div class="author">
+                  <img
+                    src="assets/images/author-image.jpg"
+                    alt="Jeremie Carlson"
+                  />
+
+                  <div class="author-info">
+                    <h3>Andrio Abero</h3>
+                    <p>Online Advertising</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="appointment" id="appointment">
+        <div class="appointment-container">
+          <div class="appointment-image-container">
+            <img src="assets/images/appointment-image.jpg" alt="" />
+          </div>
+
+          <div class="appointment-form">
+            <div class="appointment-form-heading">
+              <h2>Make an appointment</h2>
+            </div>
+
+            <form action="#">
+              <div class="row1">
+                <div class="name">
+                  <label for="name">Name</label>
+                  <input type="text" placeholder="Full Name" id="name" />
+                </div>
+
+                <div class="email">
+                  <label for="email">Email</label>
+                  <input type="text" placeholder="Enter Email" id="email" />
+                </div>
+              </div>
+
+              <div class="row2">
+                <div class="date">
+                  <label for="date">Date</label>
+                  <input type="date" placeholder="dd/mm/yyyy" id="date" />
+                </div>
+
+                <div class="department">
+                  <label for="department">Select Department</label>
+                  <select id="department">
+                    <option value="general">General Health</option>
+                    <option value="cardiology">Cardiology</option>
+                    <option value="dental">Dental</option>
+                    <option value="research">Medical Research</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="row3">
+                <div class="number">
+                  <label for="number">Phone Number</label>
+                  <input type="number" placeholder="Phone" id="number" />
+                </div>
+              </div>
+
+              <div class="row4">
+                <div class="message">
+                  <label for="message">Additional Message</label>
+                  <textarea id="message" placeholder="Message"></textarea>
+                </div>
+              </div>
+
+              <div class="row5">
+                <div class="submit">
+                  <button>Submit</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const sidebar = document.querySelector(".sideBar");
+
+      function showMenu() {
+        console.log("show clicked");
+        sidebar.style.display = "flex";
+      }
+
+      function hideMenu() {
+        console.log("Hide clicked");
+        sidebar.style.display = "none";
+      }
+
+      const sidebarLinks = document.querySelectorAll(".sideBar a");
+
+      sidebarLinks.forEach((link) => {
+        link.addEventListener("click", hideMenu);
+      });
+
+      window.addEventListener("resize", () => {
+        if (window.innerWidth > 800) {
+          hideMenu();
+        }
+      });
+    </script>
+  </body>
+</html>
