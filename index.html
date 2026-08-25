@@ -13,7 +13,7 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
+    <header id="header">
       <div class="header-container">
         <div class="welcome">
           <p>Welcome to a Professional Health Care</p>
@@ -75,11 +75,15 @@
           </li>
 
           <li>
-            <a href="#">Contact</a>
+            <a href="#appointment">Contact</a>
           </li>
 
           <li>
-            <button>Make an appointment</button>
+            <button
+              onclick="document.getElementById('appointment').scrollIntoView()"
+            >
+              Make an appointment
+            </button>
           </li>
         </ul>
 
@@ -116,7 +120,11 @@
           </li>
 
           <li class="hideonmobile btn">
-            <button>Make an appointment</button>
+            <button
+              onclick="document.getElementById('appointment').scrollIntoView()"
+            >
+              Make an appointment
+            </button>
           </li>
 
           <li class="menubtn" onclick="showMenu()">
@@ -545,15 +553,185 @@
       </section>
 
       <section class="map">
-          <!-- How to change your own map point
+        <!-- How to change your own map point
             1. Go to Google Maps
             2. Click on your location point
             3. Click "Share" and choose "Embed map" tab
             4. Copy only URL and paste it within the src="" field below
 	-->
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d207.63866501442416!2d73.11833914281303!3d33.62557251945523!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfeb23a81e6779%3A0xeeea9bc47851202a!2sSiezal%20Supermarket!5e0!3m2!1sen!2s!4v1787342444478!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-            </section>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d207.63866501442416!2d73.11833914281303!3d33.62557251945523!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfeb23a81e6779%3A0xeeea9bc47851202a!2sSiezal%20Supermarket!5e0!3m2!1sen!2s!4v1787342444478!5m2!1sen!2s"
+          width="600"
+          height="450"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+        ></iframe>
+      </section>
+
+      <!-- <section class="contact">
+        <div class="contact-container">
+          <div class="contact-details">
+            <div contact-detail-header>
+              <h2>
+                Contact info
+              </h2>
+            </div>
+
+            <div class="contact-description">
+              <p>Fusce at libero iaculis, venenatis augue quis, pharetra lorem. Curabitur ut dolor eu elit consequat ultricies.</p>
+            </div>
+
+            <div class="contact-info">
+              <div class="contact-number">
+                <i class="fa-solid fa-phone" style="color: rgb(116, 192, 252);"></i>
+                <p> 010-070-0170</p>
+              </div>
+
+              <div class="contact-email">
+                <i class="fa-regular fa-envelope" style="color: rgb(116, 192, 252);"></i>
+                <p>info@company.com</p>
+              </div>
+
+            </div>
+          </div>
+          <div class="contact-details">
+            <div contact-detail-header>
+              <h2>
+                Contact info
+              </h2>
+            </div>
+            <div class="footer-news-container">
+              <div class="footer-news">
+                <div footer-news-image>
+                  <img src="assets/images/contact-image.jpg" alt="news imae">
+                </div>
+                <div class="footer-news-content">
+                  <h2>Amazing Technology</h2>
+                  <p>March 08, 2018</p>
+                </div>
+              </div>
+
+              <div class="footer-news">
+                <div footer-news-image>
+                  <img src="assets/images/contact-image.jpg" alt="news imae">
+                </div>
+                <div class="footer-news-content">
+                  <h2>New Healing Process</h2>
+                  <p>February 20, 2018</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+          <div class="contact-details"></div>
+        </div>
+      </section> -->
     </main>
+
+    <footer>
+      <div class="footer-container">
+
+        <div class="contact-details">
+            <div class="detail-header">
+              <h2>
+                Contact info
+              </h2>
+            </div>
+
+            <div class="contact-description">
+              <p>Fusce at libero iaculis, venenatis augue quis, pharetra lorem. Curabitur ut dolor eu elit consequat ultricies.</p>
+            </div>
+
+            <div class="contact-info">
+              <div class="contact-number">
+                <i class="fa-solid fa-phone" style="color: rgb(116, 192, 252);"></i>
+                <p> 010-070-0170</p>
+              </div>
+
+              <div class="contact-email">
+                <i class="fa-regular fa-envelope" style="color: rgb(116, 192, 252);"></i>
+                <p>info@company.com</p>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="news-details">
+            <div class="detail-header">
+              <h2>
+                Contact info
+              </h2>
+            </div>
+            <div class="news-container">
+              <div class="news-detail-container">
+                <div class="footer-news-image">
+                  <img src="assets/images/contact-image.jpg" alt="news imae">
+                </div>
+                <div class="footer-news-content">
+                  <h2>Amazing Technology</h2>
+                  <p>March 08, 2018</p>
+                </div>
+              </div>
+
+              <div class="news-detail-container">
+                <div class="footer-news-image">
+                  <img src="assets/images/contact-image.jpg" alt="news imae">
+                </div>
+                <div class="footer-news-content">
+                  <h2>New Healing Process</h2>
+                  <p>February 20, 2018</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="timing-details">
+            <div class="detail-header">
+              <h2>
+                Opening Hours
+              </h2>
+            </div>
+
+            <div class="timing-details-container">
+              <div class="days-timing">
+
+                <p>Monday - Friday</p>
+                <p>06:00 AM - 10:00 PM</p>
+
+              </div>
+
+              <div class="days-timing">
+
+                <p>Saturday </p>
+                <p>09:00 AM - 08:00 PM</p>
+                
+              </div>
+
+              <div class="days-timing">
+
+                <p>Sunday </p>
+                <p>Closed</p>
+                
+              </div>
+            </div>
+
+            <div class="social-links">
+              <i class="fa-brands fa-square-facebook fa-xl" style="color: rgb(0, 0, 0);"></i>
+              <i class="fa-brands fa-twitter fa-xl" style="color: rgb(0, 0, 0);"></i>
+              <i class="fa-brands fa-instagram fa-xl" style="color: rgb(0, 0, 0);"></i>
+            </div>
+          </div>
+
+          <div class="go-up">
+            <div class="go-up-icon">
+              <a href="#header"><i class="fa-solid fa-angle-up" style="color: rgb(0, 0, 0);"></i></a>
+            </div>
+          </div>
+      </div>
+    </footer>
 
     <script>
       const sidebar = document.querySelector(".sideBar");

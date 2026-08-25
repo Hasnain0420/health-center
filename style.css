@@ -1249,6 +1249,362 @@ ABOUT SECTION
 }
 
 
+/* .contact{
+  width: 100%;
+  height:70vh;
+  margin-top: 50px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.contact .contact-container{
+  width: 90%;
+  height: 100%;
+  background-color: #777777;
+  flex-wrap: wrap;
+}
+
+.contact-container .contact-details{
+  flex: 1;
+  padding: 0 10px;
+  display: flex;
+  flex-direction: column;
+  min-width: 250px;
+} */
+
+/* =========================================
+   FOOTER DESIGN
+   ========================================= */
+
+footer {
+  width: 100%;
+  min-height: 70vh;
+  height: auto;
+  margin: 0;
+  padding: 100px 0 80px;
+  display: flex;
+  justify-content: center;
+  background-color: #ffffff;
+}
+
+.footer-container {
+  width: 80%;
+  min-height: 400px;
+  height: auto;
+  background-color: transparent;
+  padding-top: 50px;
+
+  display: grid;
+  grid-template-columns: 1.2fr 1.2fr 1fr;
+  gap: 70px;
+  align-items: start;
+}
+
+
+/* =========================================
+   COMMON FOOTER HEADINGS
+   ========================================= */
+
+.footer-container .detail-header h2 {
+  font-size: clamp(30px, 3.3vw, 48px);
+  font-weight: 700;
+  color: #3d3d3d;
+  margin-bottom: 30px;
+  line-height: 1.2;
+}
+
+
+/* =========================================
+   CONTACT DETAILS
+   ========================================= */
+
+.footer-container .contact-details {
+  width: 100%;
+  min-height: 350px;
+}
+
+.contact-description {
+  width: 100%;
+  max-width: 430px;
+}
+
+.contact-description p {
+  font-size: clamp(16px, 1.4vw, 20px);
+  line-height: 1.8;
+  color: #777777;
+  margin-bottom: 30px;
+}
+
+
+/* Phone + Email */
+
+.footer-container .contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-number,
+.contact-email {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.contact-number i,
+.contact-email i {
+  width: clamp(44px, 3.5vw, 55px);
+  height: clamp(44px, 3.5vw, 55px);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+  background-color: #3d3d3d;
+  color: white !important;
+
+  font-size: clamp(17px, 1.5vw, 22px);
+  flex-shrink: 0;
+}
+
+.contact-number p,
+.contact-email p {
+  color: #777777;
+  font-size: clamp(16px, 1.4vw, 20px);
+}
+
+
+/* =========================================
+   LATEST NEWS
+   ========================================= */
+
+.footer-container .news-details {
+  width: 100%;
+  min-height: 350px;
+}
+
+.footer-container .news-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.news-detail-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+
+/* News circular image */
+
+.news-detail-container .footer-news-image {
+  width: clamp(75px, 5vw, 95px);
+  height: clamp(75px, 5vw, 95px);
+
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+.news-detail-container .footer-news-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+/* News text */
+
+.footer-news-content {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.footer-news-content h2 {
+  font-size: clamp(17px, 1.4vw, 22px);
+  font-weight: 600;
+  color: #777777;
+  line-height: 1.3;
+}
+
+.footer-news-content p {
+  font-size: clamp(15px, 1.3vw, 19px);
+  color: #888888;
+}
+
+
+/* =========================================
+   OPENING HOURS
+   ========================================= */
+
+.timing-details {
+  width: 100%;
+  min-height: 350px;
+}
+
+.timing-details-container {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.days-timing {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.days-timing p {
+  font-size: clamp(16px, 1.4vw, 20px);
+  color: #777777;
+}
+
+.days-timing p:first-child {
+  min-width: 135px;
+}
+
+
+/* Closed text */
+
+.days-timing:last-child p:last-child {
+  color: #777777;
+  background-color: #ffffff;
+}
+
+
+/* =========================================
+   SOCIAL LINKS
+   ========================================= */
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(25px, 2vw, 35px);
+  margin-top: 30px;
+}
+
+.social-links i {
+  font-size: clamp(19px, 1.6vw, 24px);
+  color: #555555 !important;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.social-links i:hover {
+  color: #a5c422 !important;
+}
+
+/* =========================================
+   GO UP / FOOTER DIVIDER
+   ========================================= */
+
+.go-up {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: 1px;
+  position: relative;
+  margin-top: 30px;
+  background-color: gray;
+}
+
+.go-up-icon {
+  width: 50px;
+  height: 50px;
+  background-color: #ffffff;
+  border: 1px solid #eeeeee;
+  position: absolute;
+  top: 50%;
+  right: 10%;
+  transform: translate(50%, -50%);
+}
+
+.go-up-icon a {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-decoration: none;
+}
+
+.go-up-icon i {
+  font-size: 18px;
+}
+
+
+/* =========================================
+   TABLET
+   ========================================= */
+
+@media (max-width: 1000px) {
+
+  .footer-container {
+    width: 90%;
+    min-height: 500px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+  }
+
+  .timing-details {
+    grid-column: 1 / -1;
+  }
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 680px) {
+
+  footer {
+    min-height: auto;
+    padding: 60px 0;
+  }
+
+  .footer-container {
+    width: calc(100% - 30px);
+    min-height: auto;
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .footer-container .contact-details,
+  .footer-container .news-details,
+  .footer-container .timing-details {
+    min-height: auto;
+  }
+
+  .timing-details {
+    grid-column: auto;
+  }
+
+  .footer-container .detail-header h2 {
+    font-size: 28px;
+  }
+
+  .news-detail-container {
+    gap: 18px;
+  }
+
+  .days-timing {
+    gap: 15px;
+  }
+
+  .days-timing p:first-child {
+    min-width: 125px;
+  }
+}
+
 /* =========================
    TABLET
 ========================= */
